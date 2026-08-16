@@ -84,6 +84,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 - [@recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts) 📇 🏠 🍎 - An MCP Server Integration with Apple Shortcuts
 - [@kimtth/mcp-aoai-web-browsing](https://github.com/kimtth/mcp-aoai-web-browsing) 🐍 🏠 - A `minimal` server/client MCP implementation using Azure OpenAI and Playwright.
 - [@pskill9/web-search](https://github.com/pskill9/web-search) 📇 🏠 - An MCP server that enables free web searching using Google search results, with no API keys required.
+- [vostride/agent-qa](https://github.com/vostride/agent-qa) [![vostride/agent-qa MCP server](https://glama.ai/mcp/servers/vostride/agent-qa/badges/score.svg)](https://glama.ai/mcp/servers/vostride/agent-qa) 📇 🏠 - Source-available application QA server for defining, validating, running, and triaging natural-language web and mobile tests with configurable providers.
 
 ### 🎨 <a name="art-and-culture"></a>Art & Culture
 
